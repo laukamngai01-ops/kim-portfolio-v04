@@ -1081,39 +1081,6 @@ export const projects = [
     }
   },
   {
-    "id": "after-us",
-    "title": "AFTER US",
-    "titleZh": "人類之後",
-    "category": "AI Film",
-    "disciplines": ["ai-film"],
-    "cover": "./media/assets/after-us/after-us-poster-640.webp",
-    "items": [
-      {
-        "type": "video",
-        "image": "./media/assets/after-us/after-us-poster.webp",
-        "small": "./media/assets/after-us/after-us-poster-640.webp",
-        "src": "./media/assets/after-us/after-us.mp4",
-        "width": 1280,
-        "height": 720,
-        "imageWidth": 1280,
-        "imageHeight": 720,
-        "smallWidth": 640,
-        "smallHeight": 360,
-        "id": "after-us/film",
-        "label": "Concept film / A fictional city in three acts",
-        "labelZh": "概念短片／虛構城市的三幕"
-      }
-    ],
-    "intro": "A future city is imagined as a place that can grow around what people leave behind. Three acts move from the waterline to the mineral surfaces, then pull back to the coastline. Kim commissioned the study for the portfolio. Three AI-generated stills are brought together through camera movement, masks, typography and original synthesized sound made with Codex.",
-    "introZh": "這座未來城市沿着人類留下的建築繼續生長。影片以遺留、生長、共生三幕展開，從水線靠近礦物表面，最後拉回海岸全景。Kim 為作品集提出製作目標。三張 AI 生成靜幀透過 Codex 協作製作的運鏡、遮罩、排版與原創合成聲音串連。",
-    "role": "Portfolio brief / AI-assisted motion study",
-    "roleZh": "作品集命題／AI 輔助動態影像研究",
-    "disclosure": "自發概念作品 · 虛構場景 · AI 生成靜幀與 Codex 輔助後期",
-    "source": {
-      "subtitle": ["A future city in three acts", "未來城市的三幕"]
-    }
-  },
-  {
     "id": "orbit-sound-studies",
     "title": "ORBIT — Sound Studies",
     "titleZh": "ORBIT 聆聽習作",
