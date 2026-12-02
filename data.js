@@ -888,204 +888,13 @@ export const projects = [
     }
   },
   {
-    "id": "visual-art-afterlight",
-    "title": "AFTERLIGHT",
-    "titleZh": "餘光",
-    "category": "Design",
-    "disciplines": [
-      "design"
-    ],
-    "cover": "./media/assets/visual-art-20261029/afterlight/thumb-960.webp",
-    "items": [
-      {
-        "type": "image",
-        "image": "./media/assets/visual-art-20261029/afterlight/artwork-01.webp",
-        "small": "./media/assets/visual-art-20261029/afterlight/artwork-01-960.webp",
-        "src": "./media/assets/visual-art-20261029/afterlight/artwork-01.webp",
-        "width": 1600,
-        "height": 2000,
-        "imageWidth": 1600,
-        "imageHeight": 2000,
-        "smallWidth": 960,
-        "smallHeight": 1200,
-        "id": "visual-art-afterlight/artwork-01",
-        "label": "Optical nucleus / Exhibition poster",
-        "labelZh": "主海報"
-      },
-      {
-        "type": "image",
-        "image": "./media/assets/visual-art-20261029/afterlight/artwork-02.webp",
-        "small": "./media/assets/visual-art-20261029/afterlight/artwork-02-960.webp",
-        "src": "./media/assets/visual-art-20261029/afterlight/artwork-02.webp",
-        "width": 1600,
-        "height": 2000,
-        "imageWidth": 1600,
-        "imageHeight": 2000,
-        "smallWidth": 960,
-        "smallHeight": 1200,
-        "id": "visual-art-afterlight/artwork-02",
-        "label": "Exposure register / Editorial poster",
-        "labelZh": "編輯式海報"
-      },
-      {
-        "type": "image",
-        "image": "./media/assets/visual-art-20261029/afterlight/artwork-03.webp",
-        "small": "./media/assets/visual-art-20261029/afterlight/artwork-03-960.webp",
-        "src": "./media/assets/visual-art-20261029/afterlight/artwork-03.webp",
-        "width": 1920,
-        "height": 720,
-        "imageWidth": 1920,
-        "imageHeight": 720,
-        "smallWidth": 960,
-        "smallHeight": 360,
-        "id": "visual-art-afterlight/artwork-03",
-        "label": "Optical nucleus / Website banner",
-        "labelZh": "網站橫幅"
-      },
-      {
-        "type": "image",
-        "image": "./media/assets/visual-art-20261029/afterlight/artwork-04.webp",
-        "small": "./media/assets/visual-art-20261029/afterlight/artwork-04-960.webp",
-        "src": "./media/assets/visual-art-20261029/afterlight/artwork-04.webp",
-        "width": 1080,
-        "height": 1350,
-        "imageWidth": 1080,
-        "imageHeight": 1350,
-        "smallWidth": 960,
-        "smallHeight": 1200,
-        "id": "visual-art-afterlight/artwork-04",
-        "label": "Programme concept / Social post",
-        "labelZh": "社交內容帖"
-      },
-      {
-        "type": "image",
-        "image": "./media/assets/visual-art-20261029/afterlight/artwork-05.webp",
-        "small": "./media/assets/visual-art-20261029/afterlight/artwork-05-960.webp",
-        "src": "./media/assets/visual-art-20261029/afterlight/artwork-05.webp",
-        "width": 1080,
-        "height": 1920,
-        "imageWidth": 1080,
-        "imageHeight": 1920,
-        "smallWidth": 960,
-        "smallHeight": 1707,
-        "id": "visual-art-afterlight/artwork-05",
-        "label": "Countdown concept / Vertical story",
-        "labelZh": "竪屏故事"
-      },
-      {
-        "type": "image",
-        "image": "./media/assets/visual-art-20261029/afterlight/artwork-06.webp",
-        "small": "./media/assets/visual-art-20261029/afterlight/artwork-06-960.webp",
-        "src": "./media/assets/visual-art-20261029/afterlight/artwork-06.webp",
-        "width": 1080,
-        "height": 1080,
-        "imageWidth": 1080,
-        "imageHeight": 1080,
-        "smallWidth": 960,
-        "smallHeight": 960,
-        "id": "visual-art-afterlight/artwork-06",
-        "label": "Identity composition / Square tile",
-        "labelZh": "社交方圖"
-      }
-    ],
-    "intro": "AFTERLIGHT imagines a light-art exhibition through two graphic languages: a four-way optical nucleus and interrupted colour bands. Deep violet, rose and condensed type extend across six cultural-event layouts. The work uses authored vector graphics and AI-assisted typography, without photography or generative images. T−03 is a countdown-layout example, not a real date; no real venue, tickets or partner institutions are implied. A supplemental identity-system board remains in the source collection and is not counted as a main artwork.",
-    "introZh": "AFTERLIGHT 是一個想像的光影藝術展覽。四向光核與被打斷的色帶構成兩套視覺語法，透過深紫、玫瑰粉和窄身字體，延伸成文化活動的識別與社交內容。另附視覺規範板，展示圖形、色彩與字體的關係。 虛構概念展覽；原創向量圖形與 AI 輔助排版，未使用實拍或生成式影像。T−03 是倒數版式示例，沒有真實活動日期、地點、售票或合作機構。",
-    "role": "AI-assisted concept, code and layout / Self-initiated study",
-    "roleZh": "AI 輔助概念、程式與排版／自發研究",
-    "disclosure": "Self-initiated fictional exhibition · AI-assisted concept & layout · 虛構概念展覽／AI 輔助概念與排版",
-    "source": {
-      "id": "visual-art-afterlight",
-      "number": "15",
-      "name": "AFTERLIGHT",
-      "title": [
-        "AFTERLIGHT",
-        "餘光"
-      ],
-      "category": [
-        "Design",
-        "設計"
-      ],
-      "discipline": "design",
-      "disciplines": [
-        "design"
-      ],
-      "subtitle": [
-        "AI-assisted design / Fictional art exhibition · 2026",
-        "藝術活動 / 視覺識別 · 2026"
-      ],
-      "intro": [
-        "AFTERLIGHT imagines a light-art exhibition through two graphic languages: a four-way optical nucleus and interrupted colour bands. Deep violet, rose and condensed type extend across six cultural-event layouts. The work uses authored vector graphics and AI-assisted typography, without photography or generative images. T−03 is a countdown-layout example, not a real date; no real venue, tickets or partner institutions are implied. A supplemental identity-system board remains in the source collection and is not counted as a main artwork.",
-        "AFTERLIGHT 是一個想像的光影藝術展覽。四向光核與被打斷的色帶構成兩套視覺語法，透過深紫、玫瑰粉和窄身字體，延伸成文化活動的識別與社交內容。另附視覺規範板，展示圖形、色彩與字體的關係。 虛構概念展覽；原創向量圖形與 AI 輔助排版，未使用實拍或生成式影像。T−03 是倒數版式示例，沒有真實活動日期、地點、售票或合作機構。"
-      ],
-      "role": [
-        "AI-assisted concept, code and layout / Self-initiated study",
-        "AI 輔助概念、程式與排版／自發研究"
-      ],
-      "facts": [
-        {
-          "label": [
-            "Work status",
-            "作品性質"
-          ],
-          "value": [
-            "Concept work; no client commission",
-            "概念作品；非真實客戶委託"
-          ]
-        },
-        {
-          "label": [
-            "Collection",
-            "展示內容"
-          ],
-          "value": [
-            "6 artworks",
-            "6 幅作品"
-          ]
-        }
-      ],
-      "cover": "visual-art-afterlight/cover",
-      "items": [
-        "visual-art-afterlight/artwork-01",
-        "visual-art-afterlight/artwork-02",
-        "visual-art-afterlight/artwork-03",
-        "visual-art-afterlight/artwork-04",
-        "visual-art-afterlight/artwork-05",
-        "visual-art-afterlight/artwork-06"
-      ],
-      "labels": {
-        "visual-art-afterlight/artwork-01": [
-          "Optical nucleus / Exhibition poster",
-          "主海報"
-        ],
-        "visual-art-afterlight/artwork-02": [
-          "Exposure register / Editorial poster",
-          "編輯式海報"
-        ],
-        "visual-art-afterlight/artwork-03": [
-          "Optical nucleus / Website banner",
-          "網站橫幅"
-        ],
-        "visual-art-afterlight/artwork-04": [
-          "Programme concept / Social post",
-          "社交內容帖"
-        ],
-        "visual-art-afterlight/artwork-05": [
-          "Countdown concept / Vertical story",
-          "竪屏故事"
-        ],
-        "visual-art-afterlight/artwork-06": [
-          "Identity composition / Square tile",
-          "社交方圖"
-        ]
-      }
-    }
-  },
-  {
     "id": "orbit-sound-studies",
     "title": "ORBIT — Sound Studies",
     "titleZh": "ORBIT 聆聽習作",
     "category": "Design",
-    "disciplines": ["design"],
+    "disciplines": [
+      "design"
+    ],
     "cover": "./media/assets/orbit-sound-studies/hero-poster-640.webp",
     "items": [
       {
@@ -1102,45 +911,18 @@ export const projects = [
         "id": "orbit-sound-studies/hero",
         "label": "Sound as sculpture / Hero poster",
         "labelZh": "聲音如雕塑／主海報"
-      },
-      {
-        "type": "image",
-        "image": "./media/assets/orbit-sound-studies/rhythm-editorial.webp",
-        "small": "./media/assets/orbit-sound-studies/rhythm-editorial-640.webp",
-        "src": "./media/assets/orbit-sound-studies/rhythm-editorial.webp",
-        "width": 1600,
-        "height": 2000,
-        "imageWidth": 1600,
-        "imageHeight": 2000,
-        "smallWidth": 640,
-        "smallHeight": 800,
-        "id": "orbit-sound-studies/rhythm",
-        "label": "Space for tempo / Editorial poster",
-        "labelZh": "節奏的留白／編輯式海報"
-      },
-      {
-        "type": "image",
-        "image": "./media/assets/orbit-sound-studies/web-banner.webp",
-        "small": "./media/assets/orbit-sound-studies/web-banner-640.webp",
-        "src": "./media/assets/orbit-sound-studies/web-banner.webp",
-        "width": 1920,
-        "height": 720,
-        "imageWidth": 1920,
-        "imageHeight": 720,
-        "smallWidth": 640,
-        "smallHeight": 240,
-        "id": "orbit-sound-studies/banner",
-        "label": "Sound as sculpture / Website banner",
-        "labelZh": "聲音如雕塑／網站橫幅"
       }
     ],
-    "intro": "A self-initiated visual identity for a fictional headphone brand. Mineral silver and ink-blue fabric give the object its silhouette, while broken elliptical lines express rhythm in the editorial poster. The original wordmark, vector graphics and bilingual layout were developed with Codex, and the product images are AI-generated concept visuals.",
-    "introZh": "一組為虛構耳機品牌設計的自發識別提案。礦物銀與墨藍織物勾勒產品輪廓，斷續的橢圓線條則在編輯海報中組成節奏。原創字標、向量圖形與雙語版式由 Codex 協作製作，產品影像屬於 AI 生成的概念視覺。",
+    "intro": "A self-initiated visual identity for a fictional headphone brand. Mineral silver and ink-blue fabric give the object its silhouette on the hero poster. The original wordmark, vector graphics and bilingual layout were developed with Codex, and the product images are AI-generated concept visuals.",
+    "introZh": "一組為虛構耳機品牌設計的自發識別提案。礦物銀與墨藍織物在主海報上勾勒產品輪廓。原創字標、向量圖形與雙語版式由 Codex 協作製作，產品影像屬於 AI 生成的概念視覺。",
     "role": "Portfolio concept brief / Codex-assisted identity and layout",
     "roleZh": "作品集概念命題／Codex 輔助識別與排版",
     "disclosure": "自發原創概念提案 · 虛構品牌 · AI 生成產品視覺",
     "source": {
-      "subtitle": ["Fictional headphone brand identity", "虛構耳機品牌識別"]
+      "subtitle": [
+        "Fictional headphone brand identity",
+        "虛構耳機品牌識別"
+      ]
     }
   },
   {
@@ -1460,27 +1242,6 @@ export const projects = [
       },
       {
         "type": "image",
-        "image": "./media/assets/packaging-studies/pk104-after-closing-poster.webp",
-        "small": "./media/assets/packaging-studies/pk104-after-closing-thumb.webp",
-        "src": "./media/assets/packaging-studies/pk104-after-closing-poster.webp",
-        "width": 1280,
-        "height": 1024,
-        "imageWidth": 1280,
-        "imageHeight": 1024,
-        "smallWidth": 640,
-        "smallHeight": 512,
-        "label": "After Hours",
-        "labelZh": "閉店之後",
-        "id": "packaging-studies/pk104-after-closing",
-        "model": "./media/assets/packaging-studies/pk104-after-closing.glb",
-        "modelView": [
-          -0.55,
-          1.47,
-          1
-        ]
-      },
-      {
-        "type": "image",
         "image": "./media/assets/packaging-studies/pk092-waiting-bean-poster.webp",
         "small": "./media/assets/packaging-studies/pk092-waiting-bean-thumb.webp",
         "src": "./media/assets/packaging-studies/pk092-waiting-bean-poster.webp",
@@ -1501,8 +1262,8 @@ export const projects = [
         ]
       }
     ],
-    "intro": "Five self-initiated packaging concepts. The models preserve the printed surfaces and box structures so the graphics can be read from different angles.",
-    "introZh": "五款自發包裝設計習作，涵蓋紙盒、抽屜盒和天地蓋結構。在 3D 預覽裏可以轉動模型，查看正面、側面和底部的印刷細節。",
+    "intro": "Four self-initiated packaging concepts. The models preserve the printed surfaces and box structures so the graphics can be read from different angles.",
+    "introZh": "四款自發包裝設計習作，呈現不同盒型與印刷設計。在 3D 預覽裏可以轉動模型，查看正面、側面和底部的印刷細節。",
     "role": "Packaging concept / Visual design and 3D presentation",
     "roleZh": "包裝概念／視覺設計與 3D 展示",
     "disclosure": "自發設計習作 · 3D 包裝概念"
