@@ -198,6 +198,118 @@
   color: var(--reader-muted);
 }
 
+#index-list.is-grouped {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(24px, 3vw, 44px) clamp(28px, 5vw, 72px);
+}
+
+.index-group-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 3px 14px;
+  padding-block: 0 9px;
+  border-bottom: 1px solid #b8bcc5;
+}
+
+.index-group-header h2 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 10px;
+  margin: 0;
+  color: var(--reader-ink);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.index-group-header h2 span,
+.index-group-count,
+.index-project-count {
+  color: var(--reader-muted);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.index-project {
+  display: grid;
+  grid-template-columns: clamp(62px, 8vw, 94px) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px clamp(10px, 1.5vw, 20px);
+  width: 100%;
+  min-height: 74px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--reader-line);
+  color: var(--reader-ink);
+  text-align: start;
+}
+
+.index-project img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.6;
+  object-fit: contain;
+  background: #e1e3e8;
+  border-radius: 3px;
+}
+
+.index-project-name {
+  min-width: 0;
+  font-family: 'Archivo', 'Microsoft JhengHei', sans-serif;
+  font-size: clamp(16px, 1.6vw, 22px);
+  letter-spacing: -.035em;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.index-project-name small {
+  display: block;
+  margin-top: 4px;
+  font: 400 12px/1.45 'DM Sans', 'Microsoft JhengHei', sans-serif;
+  letter-spacing: 0;
+  color: var(--reader-muted);
+}
+
+.index-project-count {
+  max-width: 9em;
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.index-project:focus-visible {
+  outline: 2px solid #5a6793;
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  .index-project:hover { background: rgba(255, 255, 255, .26); }
+}
+
+@media (max-width: 880px) {
+  #index-list.is-grouped { grid-template-columns: minmax(0, 1fr); }
+  .index-project { grid-template-columns: 83px minmax(0, 1fr) auto; }
+}
+
+@media (max-width: 500px) {
+  .index-project {
+    grid-template-columns: 69px minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    row-gap: 3px;
+  }
+  .index-project img { grid-row: 1 / 3; }
+  .index-project-name { align-self: end; }
+  .index-project-count {
+    align-self: start;
+    max-width: none;
+    text-align: start;
+  }
+}
+
 /* Gallery scope switch and a contact sheet of the actual images. */
 #index-scopes {
   display: flex;
