@@ -5,13 +5,18 @@ export function bindPortfolioReader(reader, { projects, onSelect, canSelect = ()
   let activeProject = null;
   let activeIndex = 0;
   let modelController = null;
+  let modelViewer = null;
   function text(selector, value) { $(selector).textContent = value || ''; }
-  function mediaPause() { stage.querySelector('video')?.pause(); }
+  function mediaPause() {
+    stage.querySelector('video')?.pause();
+    modelViewer?.playback?.pause();
+  }
 
   function clearStage() {
     mediaPause();
     modelController?.abort();
     modelController = null;
+    modelViewer = null;
     stage.replaceChildren();
   }
 
@@ -22,7 +27,7 @@ export function bindPortfolioReader(reader, { projects, onSelect, canSelect = ()
     status.setAttribute('role', 'status');
     const launch = document.createElement('button');
     launch.type = 'button';
-    launch.textContent = '旋轉模型';
+    launch.textContent = item.modelAnimation ? '播放 3D 動畫' : '旋轉模型';
     controls.append(status, launch);
     stage.append(controls);
 
@@ -33,8 +38,11 @@ export function bindPortfolioReader(reader, { projects, onSelect, canSelect = ()
       launch.disabled = true;
       status.textContent = '正在載入模型…';
       const reset = document.createElement('button');
+      const playback = document.createElement('button');
       const showFallback = () => {
         controller.abort();
+        modelViewer = null;
+        playback.remove();
         status.textContent = '3D 暫時無法載入，仍可查看圖片。';
         launch.textContent = '重新載入 3D';
         launch.disabled = false;
@@ -46,14 +54,29 @@ export function bindPortfolioReader(reader, { projects, onSelect, canSelect = ()
       try {
         const { mountModelViewer } = await import('./model-viewer.js');
         if (signal.aborted) return;
-        const viewer = await mountModelViewer(stage, item, { signal, onFailure: showFallback });
+        const viewer = await mountModelViewer(stage, item, {
+          signal, onFailure: showFallback,
+          onPlaybackState(state) {
+            playback.textContent = { playing: '暫停動畫', paused: '繼續播放', finished: '重播動畫' }[state];
+          },
+        });
         if (signal.aborted) return;
-        status.textContent = '拖動旋轉 · 捏合或滾輪縮放';
+        modelViewer = viewer;
+        status.textContent = viewer.playback ? '' : '拖動旋轉 · 捏合或滾輪縮放';
         reset.type = 'button';
         reset.textContent = '重設角度';
         reset.addEventListener('click', viewer.reset, { signal });
-        launch.replaceWith(reset);
-        viewer.canvas.focus({ preventScroll: true });
+        if (viewer.playback) {
+          playback.type = 'button';
+          playback.textContent = '播放動畫';
+          playback.addEventListener('click', () => viewer.playback.toggle(), { signal });
+          launch.replaceWith(playback, reset);
+          if (!document.hidden) viewer.playback.toggle();
+          playback.focus({ preventScroll: true });
+        } else {
+          launch.replaceWith(reset);
+          viewer.canvas.focus({ preventScroll: true });
+        }
       } catch {
         if (!signal.aborted) showFallback();
       }
