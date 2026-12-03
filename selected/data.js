@@ -12,3 +12,17 @@ export const projects = source.map(project => ({
 export const items = projects.flatMap(project => project.items.map((item, index) => ({
   key: `${project.id}:${index}`, projectId: project.id, index, project, item,
 })));
+
+// Reordered series write stable film IDs while continuing to read their earlier numeric links.
+export function mediaBookmark(project, index) {
+  return (project.legacyMediaBookmarks && project.items[index]?.filmId) || index;
+}
+
+export function mediaIndexFromBookmark(project, bookmark) {
+  if (project.legacyMediaBookmarks && bookmark !== undefined) {
+    const filmId = project.legacyMediaBookmarks[bookmark] ?? bookmark;
+    const index = project.items.findIndex(item => item.filmId === filmId);
+    if (index !== -1) return index;
+  }
+  return Math.max(0, Math.min(project.items.length - 1, Math.trunc(Number(bookmark) || 0)));
+}

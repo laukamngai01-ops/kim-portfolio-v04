@@ -1,5 +1,5 @@
 import { films, filmURL, filmsURL } from '../a24/catalog.js';
-import { projects } from '../selected/data.js';
+import { projects, mediaIndexFromBookmark } from '../selected/data.js';
 
 const archival = new URL(location.href).searchParams.get('edition') === 'vinyl';
 
@@ -17,7 +17,7 @@ function migrateBookmark(event) {
   if ((scene === 'sphere' || scene === 'discs') && section === 'project') {
     const project = projects.find(project => project.id === projectId);
     if (project) {
-      const index = Math.max(0, Math.min(project.items.length - 1, Math.trunc(Number(rawIndex) || 0)));
+      const index = mediaIndexFromBookmark(project, rawIndex);
       const film = films.find(film => film.projectId === project.id && film.index === index);
       if (!film) {
         history.replaceState(history.state, '', `#helix/project/${project.id}/${index}`);

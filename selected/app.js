@@ -1,4 +1,4 @@
-import { projects, items } from './data.js';
+import { projects, items, mediaBookmark, mediaIndexFromBookmark } from './data.js';
 import { bindPortfolioReader } from './reader.js';
 
 const $ = selector => document.querySelector(selector);
@@ -24,7 +24,7 @@ const descriptions = {
 let activeScene = 'sphere';
 const mediaReader = bindPortfolioReader(reader, {
   projects, canSelect: () => !routeBusy,
-  onSelect: (project, index) => history.replaceState(history.state, '', `#${activeScene}/project/${project.id}/${index}`),
+  onSelect: (project, index) => history.replaceState(history.state, '', `#${activeScene}/project/${project.id}/${mediaBookmark(project, index)}`),
 });
 let returnFocus = null;
 let routeQueue = Promise.resolve();
@@ -145,7 +145,7 @@ function openItem(projectId, index = 0, trigger) {
   if (directoryFrom) directory?.remember(trigger || document.activeElement);
   returnFocus = indexDialog.open ? $('#open-index') : (trigger instanceof HTMLElement ? trigger : document.activeElement);
   if (indexDialog.open) indexDialog.close();
-  history.pushState({ selectedReader: true, ...(directoryFrom ? { directoryFrom } : {}) }, '', `#${activeScene}/project/${projectId}/${Number(index) || 0}`);
+  history.pushState({ selectedReader: true, ...(directoryFrom ? { directoryFrom } : {}) }, '', `#${activeScene}/project/${projectId}/${mediaBookmark(project, Number(index) || 0)}`);
   queueRoute();
 }
 
@@ -197,8 +197,9 @@ async function syncRoute() {
         $('#close-index').focus({ preventScroll: true });
       }
     } else if (project) {
-      if (reader.open) { mediaReader.show(project, parts[3]); setReaderReturnLabel(); }
-      else await openReader(project, parts[3]);
+      const index = mediaIndexFromBookmark(project, parts[3]);
+      if (reader.open) { mediaReader.show(project, index); setReaderReturnLabel(); }
+      else await openReader(project, index);
     } else {
       if (parts.length > 1 || parts[0] !== name) history.replaceState(null, '', `#${name}`);
       if (glass) {
