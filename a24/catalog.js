@@ -1,4 +1,4 @@
-import { items } from '../selected/data.js';
+import { items, mediaIndexFromBookmark } from '../selected/data.js';
 
 // Notes describe the individual cut. Durations come from its local playback copy.
 const filmDetails = {
@@ -44,6 +44,8 @@ export function resolveView(url) {
   const entry = match && films.find(item => item.id === match[1]);
   if (!entry) return { kind: 'missing' };
   const media = url.searchParams.get('media');
-  const mediaIndex = media !== null && /^\d+$/.test(media) && entry.project.items[Number(media)] ? Number(media) : entry.index;
+  const mediaIndex = media !== null && /^\d+$/.test(media) && entry.project.items[Number(media)]
+    ? mediaIndexFromBookmark(entry.project, media)
+    : entry.index;
   return { kind: 'detail', entry, mediaIndex, watch: Boolean(match[2]) || url.searchParams.get('watch') === '1' };
 }
