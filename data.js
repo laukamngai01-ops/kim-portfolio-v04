@@ -642,8 +642,11 @@ export const projects = [
         "smallWidth": 960,
         "smallHeight": 678,
         "id": "graphic-design/graphic_design_study_case_1",
-        "label": "Made to be seen.",
-        "labelZh": "讓訊息被看見。"
+        "label": "DC Ballet desk calendar · Page-flip animation",
+        "labelZh": "DC Ballet 坐檯月曆設計｜翻頁動畫",
+        "model": "./media/assets/dc-ballet-interactive-design/desk-calendar-2026.glb",
+        "modelAnimation": "Flip through 2026 | cover to December",
+        "modelView": [0.33, 0.47, 1]
       },
       {
         "type": "image",
@@ -717,8 +720,11 @@ export const projects = [
         "smallWidth": 960,
         "smallHeight": 784,
         "id": "graphic-design/graphic_v2_3",
-        "label": "Made to be seen.",
-        "labelZh": "讓訊息被看見。"
+        "label": "DC Ballet red packet · Open-and-close animation",
+        "labelZh": "DC Ballet 紅包設計｜開合動畫",
+        "model": "./media/assets/dc-ballet-interactive-design/lai-see-2026.glb",
+        "modelAnimation": "Open and close voucher flap",
+        "modelView": [0.2, 0.1, 1]
       },
       {
         "type": "image",
@@ -826,8 +832,8 @@ export const projects = [
         "id": "graphic-design/christmas-holiday-notice"
       }
     ],
-    "intro": "Calendars, promotional banners and event artwork for a ballet school. A selection of finished designs across print, desktop and mobile formats.",
-    "introZh": "為芭蕾舞學校製作的月曆、宣傳橫幅與活動視覺，涵蓋印刷、桌面及流動裝置等不同使用情境。",
+    "intro": "Calendars, red packets, promotional banners and event artwork for DC Ballet. The 2026 desk calendar and red packet also include interactive 3D presentations of their printed designs.",
+    "introZh": "為 DC Ballet 製作的月曆、紅包、宣傳橫幅與活動視覺。2026 年坐檯月曆和紅包附有互動 3D 模型，可查看翻頁與開合效果。",
     "role": "Graphic design / Image editing / Layout",
     "roleZh": "平面設計／影像編修／版面編排",
     "disclosure": "",
